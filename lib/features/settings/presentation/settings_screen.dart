@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:path/path.dart' as path;
@@ -90,6 +91,14 @@ class SettingsScreen extends ConsumerWidget {
           const SizedBox(height: 24),
           const BackupSection(),
           const SizedBox(height: 24),
+          Text('Данные', style: theme.textTheme.titleMedium),
+          const SizedBox(height: 8),
+          OutlinedButton.icon(
+            onPressed: () => context.push('/settings/policy'),
+            icon: const Icon(Icons.privacy_tip_outlined),
+            label: const Text('Политика данных'),
+          ),
+          const SizedBox(height: 24),
           Text('О приложении', style: theme.textTheme.titleMedium),
           const SizedBox(height: 4),
           Text(
@@ -104,7 +113,8 @@ class SettingsScreen extends ConsumerWidget {
               context: context,
               applicationName: appName,
               applicationVersion: appVersionLabel,
-              applicationLegalese: 'Данные не отправляются на сервер.',
+              applicationLegalese:
+                  'Сервера нет. Записи остаются на телефоне, пока вы сами не сохраните копию.',
               children: const [
                 Text(
                   'Офлайн-учёт обслуживания, расходов и напоминаний по автомобилям.',

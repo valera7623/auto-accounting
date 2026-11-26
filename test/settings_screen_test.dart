@@ -43,6 +43,9 @@ void main() {
     await tester.tap(find.text('Мили'));
     await tester.pump();
 
+    await tester.scrollUntilVisible(find.text('Политика данных'), 400);
+    expect(find.text('Политика данных'), findsOneWidget);
+
     final settings = isar!.appSettings.getSync(0);
     expect(settings?.theme, ThemePreference.dark);
     expect(settings?.distanceUnit, DistanceUnit.mi);

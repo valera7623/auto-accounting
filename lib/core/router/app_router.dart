@@ -6,6 +6,7 @@ import '../../features/cars/presentation/car_form_screen.dart';
 import '../../features/cars/presentation/car_home_screen.dart';
 import '../../features/cars/presentation/cars_list_screen.dart';
 import '../../features/expenses/presentation/expense_form_screen.dart';
+import '../../features/settings/presentation/data_policy_screen.dart';
 import '../../features/settings/presentation/settings_screen.dart';
 import '../../features/statistics/presentation/statistics_screen.dart';
 import '../../features/expenses/presentation/expense_screen.dart';
@@ -24,6 +25,12 @@ final routerProvider = Provider<GoRouter>((ref) {
       GoRoute(
         path: '/settings',
         builder: (context, state) => const SettingsScreen(),
+        routes: [
+          GoRoute(
+            path: 'policy',
+            builder: (context, state) => const DataPolicyScreen(),
+          ),
+        ],
       ),
       GoRoute(
         path: '/cars',
