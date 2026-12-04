@@ -4,6 +4,7 @@
 
 list(APPEND FLUTTER_PLUGIN_LIST
   file_selector_windows
+  firebase_core
   isar_community_flutter_libs
   url_launcher_windows
   share_plus

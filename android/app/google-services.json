@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "853151795737",
+    "project_id": "avto-uchet-7623",
+    "storage_bucket": "avto-uchet-7623.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:853151795737:android:4789de2b8a5b3408527888",
+        "android_client_info": {
+          "package_name": "ru.autouchet.auto_accounting"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCR8LGj37B8mIwuKoZOIuLBIYM9NJMJHz0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
